@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Parv Arora 👋
 
-<!--
-**parvarora0101/parvarora0101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Undergraduate | Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science & Engineering student passionate about **building web applications, backend systems, and exploring AI/ML**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🔭 Currently building full-stack projects with **React, Node.js, Express & MongoDB**
+* 🌱 Exploring **Backend Development, AI/ML & scalable systems**
+* 💡 Interested in **Software Engineering, Startups & Technology**
+* 🚀 Always learning and building something new
+
+### 🛠️ Tech Stack
+
+**Languages:** Java, JavaScript, Python, SQL
+**Frontend:** React.js, HTML, CSS
+**Backend:** Node.js, Express.js, REST APIs
+**Databases:** MongoDB, PostgreSQL
+**AI/ML:** Machine Learning, NLP, PyTorch
+**Tools:** Git, GitHub, VS Code, Postman
+
+### 🚀 Featured Projects
+
+**Techou** — Full-stack note-taking application with authentication, REST APIs and database integration.
+
+**ReName-it** — URL shortener with custom aliases, availability validation and MongoDB persistence.
+
+### 📫 Connect With Me
+
+* 💼 [LinkedIn](linkedin.com/in/dex01)
+* 💻 [GitHub](https://github.com/parvarora0101)
+
+---
+
+⭐ *Building, learning, and improving one project at a time.*
